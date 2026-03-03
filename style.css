@@ -1,0 +1,93 @@
+/* --- Google Fontsから可愛いフォントを読み込む --- */
+/* 全体を丸ゴシック体、タイトルを手書き風にします */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Zen+Maru+Gothic:wght@400;700&display=swap');
+
+body {
+  /* 変更：背景色を、より柔らかいパステルベージュに */
+  background-color: #fdfaf5;
+  /* 変更：読み込んだ丸ゴシック体を指定 */
+  font-family: 'Zen Maru Gothic', sans-serif;
+  color: #555; /* 文字色を真っ黒から薄いグレーにして柔らかく */
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  /* サイト全体の大きなタイトルを中央揃えにする */
+
+  text-align: center !important;
+  margin-top: 40px !important;
+  margin-bottom: 20px !important;
+  color: #ff8eb5; /* ピンク色 */
+  width: 100%;   /* 横幅いっぱいに使って真ん中に寄せる */
+}
+
+
+/* ★目次全体の枠書き ★ */
+
+.toc-container {
+  background-color: #fff0f5;
+  border: none;
+  border-radius: 20px;
+  padding: 2rem;
+  display: block;
+  max-width: 500px;
+  margin: 40px auto;
+  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.3);
+  text-align: center;
+}
+
+.toc-title {
+  color: #ff8eb5;
+  font-weight: bold;
+  font-size: 1.3rem;
+  display: inline-block;
+  margin-bottom: 15px;
+  border-bottom: 2px dashed #ffb6c1;
+  padding-bottom: 8px;
+}
+
+.toc-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 20px auto !important;
+  display: block !important;
+  max-width: 300px !important;
+}
+
+.toc-list li {
+  width: 100% !important;
+  margin-bottom: 12px !important;
+}
+
+.toc-list li a {
+  display: block !important;
+  text-align: left !important; /* 左寄せ！ */
+  padding: 12px 20px !important;
+  background-color: #fff9e6 !important;
+  border: 2px solid #ffcc00 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 0 #ffcc00 !important;
+  color: #555 !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
+  box-sizing: border-box !important;
+}
+
+.toc-list li a:hover {
+  transform: translateY(2px) !important;
+  box-shadow: 0 2px 0 #ffcc00 !important;
+}
+
+/* PC用 */
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+/* スマホ用 */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+}
